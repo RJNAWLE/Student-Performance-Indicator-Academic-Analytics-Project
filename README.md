@@ -12,7 +12,7 @@ This project analyzes 300 synthetic student records to demonstrate an end-to-end
 - demonstrates an illustrative grade-point and SPI calculation; and
 - applies a fixed review rule to identify records that may need academic follow-up.
 
-The notebook is implemented in `Student_Performance_Indicator_Field_Project (1).ipynb`. The dataset and grading examples are synthetic and must not be treated as official college records or decisions.
+The notebook is implemented in `Student_Performance_Indicator_Field_Project.ipynb`. The dataset and grading examples are synthetic and must not be treated as official college records or decisions.
 
 ## Project Information
 
